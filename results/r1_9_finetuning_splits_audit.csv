@@ -1,0 +1,17 @@
+Subject_Group,Config,N_Train,N_Val,N_Test,Total_Used,Overlap_Tr_Va,Overlap_Tr_Te,Overlap_Va_Te,Duplicates,Identical_Fixed_Test
+Subject 1,80/20,1270,317,398,1985,0,0,0,0,True
+Subject 1,70/20,1111,277,398,1786,0,0,0,0,True
+Subject 1,60/20,952,237,398,1587,0,0,0,0,True
+Subject 1,50/20,793,198,398,1389,0,0,0,0,True
+Subject 1,40/20,635,158,398,1191,0,0,0,0,True
+Subject 1,30/20,476,118,398,992,0,0,0,0,True
+Subject 1,20/20,317,79,398,794,0,0,0,0,True
+Subject 1,10/20,158,39,398,595,0,0,0,0,True
+Subjects 2-6,80/20,1277,319,400,1996,0,0,0,0,True
+Subjects 2-6,70/20,1117,279,400,1796,0,0,0,0,True
+Subjects 2-6,60/20,957,239,400,1596,0,0,0,0,True
+Subjects 2-6,50/20,798,199,400,1397,0,0,0,0,True
+Subjects 2-6,40/20,638,159,400,1197,0,0,0,0,True
+Subjects 2-6,30/20,478,119,400,997,0,0,0,0,True
+Subjects 2-6,20/20,319,79,400,798,0,0,0,0,True
+Subjects 2-6,10/20,159,39,400,598,0,0,0,0,True

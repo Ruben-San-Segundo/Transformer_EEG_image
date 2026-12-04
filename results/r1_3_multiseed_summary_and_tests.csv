@@ -1,0 +1,6 @@
+Model,Val_Mean_%,Val_SD_%,Test_Mean_%,Test_SD_%,Delta_vs_Base_%,Paired_t_p,Wilcoxon_p,McNemar_chi2_5seeds,McNemar_p
+Transformer_Baseline,59.95,0.35,58.05,1.59,0.0,,,,
+Transformer_SupCon,60.26,1.02,58.06,0.61,0.01,0.98322,1.0,0.0,1.00e+00
+Transformer_Siamese,60.7,1.16,58.34,1.19,0.28,0.77073,0.8125,0.26,6.10e-01
+Transformer_SimCLR,59.48,1.25,57.76,1.72,-0.29,0.79028,1.0,0.28,5.95e-01
+EEGChannelNet,52.05,0.61,50.58,1.14,-7.47,0.00059,0.0625,136.15,1.85e-31

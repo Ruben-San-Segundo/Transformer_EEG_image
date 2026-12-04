@@ -1,0 +1,4 @@
+Model,Total_Params,Trainable_Params,MACs_per_Sample_M,FLOPs_per_Sample_M,Train_Step_B32_ms,Infer_Step_B32_ms,Peak_GPU_Mem_B32_MB,Approx_Epoch_MultiSubj_s
+Transformer (Baseline),219944,219944,143.28,286.57,13.66,4.44,440.9,4.09
+Transformer + ProjHead (Contrastive),252968,252968,143.28,286.57,13.38,4.42,440.8,4.0
+EEGChannelNet (Palazzo et al.),5490978,5490978,22400.41,44800.82,1017.27,231.06,3745.9,304.29

@@ -1,0 +1,12 @@
+{
+  "Observed_Mean_Mahalanobis": 11.0878,
+  "Observed_SD_Mahalanobis": 1.8464,
+  "Observed_Range": [
+    7.038,
+    14.5009
+  ],
+  "Null_Perm_Mean": 0.9748,
+  "Null_Perm_SD": 0.0288,
+  "N_Permutations": 200,
+  "Permutation_p_value": 0.00498
+}

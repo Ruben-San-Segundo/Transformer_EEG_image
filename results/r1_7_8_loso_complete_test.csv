@@ -1,0 +1,49 @@
+Subject,Method,Source_Val_%,Target_Test_%
+1,"ITSA-Rec (Tangent Space, No Rot)",,1.16
+1,Full ITSA (Tangent Space + 2-Fold Procrustes),,12.58
+1,LOSO Baseline (Transformer),63.35,2.47
+1,LOSO + SupCon,63.45,2.42
+1,LOSO + Siamese Triplet,61.55,2.32
+1,LOSO + SimCLR,60.74,2.73
+1,LOSO + ITSA-Rec (Signal Recentering),69.88,2.68
+1,LOSO + Full ITSA-Signal (+2-Fold Procrustes),63.35,3.64
+2,"ITSA-Rec (Tangent Space, No Rot)",,6.07
+2,Full ITSA (Tangent Space + 2-Fold Procrustes),,17.02
+2,LOSO Baseline (Transformer),56.58,3.61
+2,LOSO + SupCon,56.18,3.16
+2,LOSO + Siamese Triplet,55.38,3.56
+2,LOSO + SimCLR,57.89,2.91
+2,LOSO + ITSA-Rec (Signal Recentering),62.71,3.41
+2,LOSO + Full ITSA-Signal (+2-Fold Procrustes),58.39,7.13
+3,"ITSA-Rec (Tangent Space, No Rot)",,4.52
+3,Full ITSA (Tangent Space + 2-Fold Procrustes),,12.95
+3,LOSO Baseline (Transformer),56.28,1.51
+3,LOSO + SupCon,56.78,1.81
+3,LOSO + Siamese Triplet,57.19,2.61
+3,LOSO + SimCLR,57.49,0.45
+3,LOSO + ITSA-Rec (Signal Recentering),67.04,1.36
+3,LOSO + Full ITSA-Signal (+2-Fold Procrustes),58.89,5.97
+4,"ITSA-Rec (Tangent Space, No Rot)",,1.96
+4,Full ITSA (Tangent Space + 2-Fold Procrustes),,12.14
+4,LOSO Baseline (Transformer),57.29,1.2
+4,LOSO + SupCon,56.38,2.41
+4,LOSO + Siamese Triplet,57.29,2.51
+4,LOSO + SimCLR,55.18,2.76
+4,LOSO + ITSA-Rec (Signal Recentering),66.33,2.36
+4,LOSO + Full ITSA-Signal (+2-Fold Procrustes),58.29,2.96
+5,"ITSA-Rec (Tangent Space, No Rot)",,2.76
+5,Full ITSA (Tangent Space + 2-Fold Procrustes),,15.42
+5,LOSO Baseline (Transformer),58.59,4.52
+5,LOSO + SupCon,57.49,3.62
+5,LOSO + Siamese Triplet,59.7,3.62
+5,LOSO + SimCLR,59.7,3.26
+5,LOSO + ITSA-Rec (Signal Recentering),66.63,1.51
+5,LOSO + Full ITSA-Signal (+2-Fold Procrustes),59.6,7.18
+6,"ITSA-Rec (Tangent Space, No Rot)",,4.97
+6,Full ITSA (Tangent Space + 2-Fold Procrustes),,19.19
+6,LOSO Baseline (Transformer),61.31,1.51
+6,LOSO + SupCon,58.59,1.41
+6,LOSO + Siamese Triplet,58.69,1.31
+6,LOSO + SimCLR,60.4,2.66
+6,LOSO + ITSA-Rec (Signal Recentering),66.63,2.51
+6,LOSO + Full ITSA-Signal (+2-Fold Procrustes),59.8,6.08

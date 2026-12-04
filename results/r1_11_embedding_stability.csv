@@ -1,0 +1,5 @@
+Representation,Params,Trustworthiness_k15,Silhouette_Subject,Silhouette_Class,5NN_Subject_Acc_%,5NN_Class_Acc_%
+Original 128D Embeddings,d_model=128 (exact),1.000 ± 0.000,-0.0011 ± 0.0000,-0.0032 ± 0.0000,95.43 ± 0.00,46.35 ± 0.00
+"LDA (2D, Subject-supervised)","n_components=2, solver=svd",0.5490 ± 0.0000,0.3639 ± 0.0000,-0.1599 ± 0.0000,86.70 ± 0.00,5.99 ± 0.00
+"t-SNE (2D, 5 seeds)","perplexity=30, init=pca, lr=auto",0.9907 ± 0.0000,-0.0572 ± 0.0000,-0.1065 ± 0.0000,94.01 ± 0.00,42.99 ± 0.00
+"UMAP (2D, 5 seeds)","n_neighbors=15, min_dist=0.1, euclidean",0.9894 ± 0.0004,-0.0363 ± 0.0023,-0.1376 ± 0.0032,92.88 ± 0.43,41.59 ± 1.04

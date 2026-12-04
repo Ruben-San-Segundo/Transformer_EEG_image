@@ -1,0 +1,7 @@
+Subject,Raw_Trials,Valid_Trials_450_600,Dropped_Trials,Num_Classes,Min_Trials_Per_Class,Max_Trials_Per_Class,Mean_Trials_Per_Class
+1,1985,1980,5,40,38,50,49.5
+2,1996,1992,4,40,48,50,49.8
+3,1996,1992,4,40,48,50,49.8
+4,1996,1994,2,40,49,50,49.85
+5,1996,1991,5,40,48,50,49.78
+6,1996,1991,5,40,47,50,49.78

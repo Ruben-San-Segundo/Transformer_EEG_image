@@ -1,0 +1,19 @@
+Strategy,Sweep,Hyperparameters,Is_Paper_Default,Val_Acc_%,Test_Acc_%,Best_Epoch
+SupCon,lambda_sweep,"lambda=0.01, tau=0.07",False,57.91,55.08,115
+SupCon,default*,"lambda=0.05, tau=0.07",True,59.44,56.29,112
+SupCon,lambda_sweep,"lambda=0.1, tau=0.07",False,59.59,57.82,112
+SupCon,lambda_sweep,"lambda=0.25, tau=0.07",False,60.51,58.43,114
+SupCon,tau_sweep,"lambda=0.05, tau=0.05",False,58.98,57.56,112
+SupCon,tau_sweep,"lambda=0.05, tau=0.2",False,58.47,56.45,118
+Siamese,lambda_sweep,"lambda=0.05, margin=0.6",False,58.52,58.43,104
+Siamese,lambda_sweep,"lambda=0.1, margin=0.6",False,59.34,56.65,106
+Siamese,default*,"lambda=0.3, margin=0.6",True,59.44,58.12,118
+Siamese,lambda_sweep,"lambda=0.5, margin=0.6",False,60.46,58.63,120
+Siamese,margin_sweep,"lambda=0.3, margin=0.3",False,59.39,57.92,112
+Siamese,margin_sweep,"lambda=0.3, margin=1.0",False,59.85,59.04,120
+SimCLR,lambda_sweep,"lambda=0.01, tau=0.4, p_aug=0.5",False,58.88,58.68,112
+SimCLR,default*,"lambda=0.05, tau=0.4, p_aug=0.5",True,59.34,56.45,114
+SimCLR,lambda_sweep,"lambda=0.1, tau=0.4, p_aug=0.5",False,59.13,57.46,117
+SimCLR,lambda_sweep,"lambda=0.2, tau=0.4, p_aug=0.5",False,58.37,56.35,112
+SimCLR,p_aug_sweep,"lambda=0.05, tau=0.4, p_aug=0.2",False,59.39,59.39,116
+SimCLR,p_aug_sweep,"lambda=0.05, tau=0.4, p_aug=0.8",False,59.18,56.29,110
