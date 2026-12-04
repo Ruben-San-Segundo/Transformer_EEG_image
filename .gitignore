@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/*.pth
+*.pt
+.venv/
+.DS_Store
